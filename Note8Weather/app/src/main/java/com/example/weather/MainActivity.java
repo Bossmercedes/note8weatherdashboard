@@ -19,6 +19,8 @@ public class MainActivity extends Activity {
         web.setBackgroundColor(Color.BLACK);
         web.getSettings().setJavaScriptEnabled(true);
         web.getSettings().setDomStorageEnabled(true);
+        // lets the bundled page read the news feeds
+        web.getSettings().setAllowUniversalAccessFromFileURLs(true);
         web.loadUrl("file:///android_asset/index.html");
         setContentView(web);
     }
